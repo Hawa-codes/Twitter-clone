@@ -16,3 +16,31 @@ body {
   overflow-y: auto;
   min-height: 100%;
 }
+
+main {
+    display: flex;
+    
+    flex-direction: row;
+}
+
+.leftsidebar {
+    width: 25%;
+    height: auto;
+    display: flex;
+    /* align-items: center; */
+    flex-direction: column;
+    background-color: #ffffff;
+    border: 1px solid #edf3f5;
+}
+
+.size-6 {
+  width: 30px;
+  height: 30px;
+}
+
+nav {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-direction: column;
+}
